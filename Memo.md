@@ -1,3 +1,5 @@
 - [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular)
+- [enaqx/awesome-react](https://github.com/enaqx/awesome-react)
+- [vuejs/awesome-vue](https://github.com/vuejs/awesome-vue)
 - [brillout/awesome-angular-components](https://github.com/brillout/awesome-angular-components)
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components)
