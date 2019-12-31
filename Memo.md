@@ -1,2 +1,3 @@
+- [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular)
 - [brillout/awesome-angular-components](https://github.com/brillout/awesome-angular-components)
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components)
